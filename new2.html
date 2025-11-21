@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart TODO — Manager Basic Project</title>
+    <link rel="stylesheet" href="new2.css">
+    <link rel="shortcut icon" href="idea.png" type="image/x-icon">
+</head>
+<body>
+    <div class="nav">
+        <h3 id="nav-one">Smart TODO — Manager Basic Project</h3> <div class="load"></div>
+        <p id="nav-two">(add / edit / delete / search / sort / persist — with deep JS concepts)</p>
+    </div>
+    <div class="main">
+        <div class="left">
+            <form id="taskForm">
+            <input id="task" type="text" placeholder="Add Your task">
+        <button id="add" type="button">Add</button>
+    </form>
+    <div class="search">
+         <input id="search" type="text" placeholder="Search Your task">
+         <select id="one">
+            <option value="All">All</option>
+            <option value="To-Do">To-Do</option>
+            <option value="Done">Done</option>
+         </select>
+         <select id="two">
+            <option value="Newest">Newest</option>
+            <option value="Oldest">Oldest</option>
+            <option value="Due-Soon">Due-Soon</option>
+            <option value="Due-Late">Due-Late</option>
+         </select>
+         <button id="clear">Clear/Completed</button>
+    </div>
+    <div id="list"></div>
+        </div>
+        <div class="right">
+            <h3 id="right-head">Quick Stats</h3>
+            <ul id="work-List">
+                <li>Total :-</li>
+                <li>To-Do :-</li>
+                <li>Done :-</li>
+            </ul>
+            <div class="last">
+            <button id="toggle-Theme">Toggle-Theme</button>
+            <div class="storage">Storage:-</div></div>
+        </div>
+    </div>
+    <div class="footer">
+    <p>Add/Edit/Delete tasks, search filter, status toggle (todo/done), sorting (newest/oldest), localStorage persistence, live quick-stats updater, random theme switcher, and clear-completed-tasks feature.</p></div>
+    <script src="new2.js"></script>
+</body>
+</html>
